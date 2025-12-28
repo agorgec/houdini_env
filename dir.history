@@ -1,0 +1,35 @@
+HIP
+{
+/home/agorgec/Downloads/!scene_files/hip files/
+/home/agorgec/Downloads/hip/Clustering & Quadtrees hiplc/
+/mnt/Projects/rnd_houdini/sequences/Ocean_Tools/DJA_Mastering_Ocean_Simulations/fx/houdini/main/hip/
+/mnt/Projects/rnd_houdini/sequences/Setups/Entagma_Advanced_Setups/fx/houdini/main/hip/
+/mnt/Projects/rnd_houdini/sequences/ML/REB_7.6/fx/houdini/week4/hip/
+/home/agorgec/Downloads/hip/Adaptive Subdivision hiplc/
+/mnt/Projects/rnd_houdini/sequences/VEX/Pragmatic/fx/houdini/main/hip/
+}
+PIC
+{
+/mnt/Projects/rnd_houdini/sequences/VEX/Pragmatic/fx/houdini/main/hip/../geo/Assets/img/
+$HIP/../geo/
+}
+GEO
+{
+$HIP/../geo/EXPORT_flip_mesh_interior/v1/
+$HIP/../geo/EXPORT_spray_vdb/v1/
+$HIP/../geo/Assets/geo/
+}
+OTL
+{
+/opt/hfs21.0.559/houdini/otls/
+/opt/hfs21.0.559/packages/apex/otls/
+/opt/hfs21.0.559/packages/kinefx/otls/
+/opt/hfs21.0.559/packages/sculpt/otls/
+/opt/hfs21.0.559/packages/shotbuilder/otls/
+/opt/hfs21.0.559/packages/texturepaint/otls/
+/opt/hfs21.0.559/houdini/help/examples/nodes/top/partitionbyindex/
+}
+MISC
+{
+$HIP/../render/
+}

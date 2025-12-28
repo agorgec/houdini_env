@@ -1,0 +1,69 @@
+// Magic: 38be80ac
+// Automatically generated PSI dialog (PSI version 21.0.559)
+// Sat Dec 27 20:47:37 2025
+
+
+f_tmp = FLOAT_FIELD;	// dialog.top.ui
+
+midpoint.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("midpoint", "Midpoint") toggle VALUE(midpoint.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+collapse.gad = ROW
+{
+    JUSTIFY(left, center)
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("collapse", "Collapse Selected Points")
+	push VALUE(collapse.val);
+
+    { WIDTH(0.1) }
+}
+
+reset_all_welds.gad = ROW
+{
+    JUSTIFY(left, center)
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("reset_all_welds", "Reset All Welds")
+	push VALUE(reset_all_welds.val);
+
+    { WIDTH(0.1) }
+}
+
+dialog_norm.gad = 
+{
+    LAYOUT(vertical) SPACING(0.02) HSTRETCH 
+    midpoint.gad; 
+    collapse.gad; 
+    reset_all_welds.gad; 
+} 
+// dialog.bot.ui
+
+extrastuffstowbar_minimize.val := 1;
+
+dialog = OPENNOTIFIER
+{
+    LAYOUT(vertical) SPACING(0.02) LOOK(bg) VALUE(open.val_) HSTRETCH
+
+    { HEIGHT(1p) LOOK(bg) HSTRETCH }
+
+    dialog_norm.gad;
+}

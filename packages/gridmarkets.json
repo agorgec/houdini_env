@@ -1,0 +1,11 @@
+{
+  "env": [
+    {
+      "var": "PYTHON_PATH",
+      "value": [
+        "$HOUDINI_USER_PREF_DIR/otls/gridmarkets_lib/py3"
+      ],
+      "method": "append"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+// Magic: c2be5dc6
+// Automatically generated PSI dialog (PSI version 21.0.559)
+// Mon Dec 22 01:51:04 2025
+
+
+f_tmp = FLOAT_FIELD;	// dialog.top.ui
+
+clearregion.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    {  }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("clearregion", "Clear Render Region")
+	push VALUE(clearregion.val);
+
+    {  }
+}
+
+clearfocus.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    {  }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("clearfocus", "Clear Focus")
+	push VALUE(clearfocus.val);
+
+    {  }
+}
+
+showgl.gad = ROW
+{
+    
+    {  }
+
+    {  }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("showgl", "Show GL Outside Region") toggle VALUE(showgl.val);
+
+    {  }
+
+    {  }
+}
+
+# warning cpp warning: "GenV3/subdialog.top.ui":11 Macro "PARMSPACING" redefined.  Using later definition
+# warning cpp warning: "GenV3/subdialog.top.ui":12 Macro "LAYOUTDIR" redefined.  Using later definition
+# warning cpp warning: "GenV3/subdialog.top.ui":13 Macro "DO_JUSTIFY" redefined.  Using later definition
+dialog_norm.gad = 
+{
+    LAYOUT(horizontal) SPACING(0.05) HSTRETCH JUSTIFY(left, center) UNSCALABLE
+    clearregion.gad; 
+    clearfocus.gad; 
+    showgl.gad; 
+} 
+// dialog.bot.ui
+
+dialog = OPENNOTIFIER
+{
+    LAYOUT(vertical) VALUE(open.val_) HSTRETCH
+
+    dialog_norm.gad;
+}

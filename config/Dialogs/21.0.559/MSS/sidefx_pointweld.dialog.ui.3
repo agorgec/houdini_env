@@ -1,0 +1,68 @@
+// Magic: 38be80ac
+// Automatically generated PSI dialog (PSI version 21.0.559)
+// Sat Dec 27 20:47:37 2025
+
+
+f_tmp = FLOAT_FIELD;	// dialog.top.ui
+
+midpoint.gad = ROW
+{
+    
+    {  }
+
+    {  }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("midpoint", "Midpoint") toggle VALUE(midpoint.val);
+
+    {  }
+
+    {  }
+}
+
+collapse.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    {  }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("collapse", "Collapse Selected Points")
+	push VALUE(collapse.val);
+
+    {  }
+}
+
+reset_all_welds.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    {  }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("reset_all_welds", "Reset All Welds")
+	push VALUE(reset_all_welds.val);
+
+    {  }
+}
+
+# warning cpp warning: "GenV3/subdialog.top.ui":11 Macro "PARMSPACING" redefined.  Using later definition
+# warning cpp warning: "GenV3/subdialog.top.ui":12 Macro "LAYOUTDIR" redefined.  Using later definition
+# warning cpp warning: "GenV3/subdialog.top.ui":13 Macro "DO_JUSTIFY" redefined.  Using later definition
+dialog_norm.gad = 
+{
+    LAYOUT(horizontal) SPACING(0.05) HSTRETCH JUSTIFY(left, center) UNSCALABLE
+    midpoint.gad; 
+    collapse.gad; 
+    reset_all_welds.gad; 
+} 
+// dialog.bot.ui
+
+dialog = OPENNOTIFIER
+{
+    LAYOUT(vertical) VALUE(open.val_) HSTRETCH
+
+    dialog_norm.gad;
+}

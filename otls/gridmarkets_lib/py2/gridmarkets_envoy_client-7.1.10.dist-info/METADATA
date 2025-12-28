@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: gridmarkets-envoy-client
+Version: 7.1.10
+Summary: Python client for GridMarkets API
+Author: GridMarkets
+Author-email: support@gridmarkets.com
+Requires-Dist: future
+Requires-Dist: requests
+

@@ -1,0 +1,1867 @@
+// Magic: c74127d0
+// Automatically generated PSI dialog (PSI version 21.0.559)
+// Sun Dec 21 21:01:34 2025
+
+
+f_tmp = FLOAT_FIELD;	// dialog.top.ui
+
+versionlabel.sval := 1;
+
+versionlabel.gad = 
+{
+    LAYOUT(vertical) SPACING(1p) HSTRETCH VMARGIN(0.05, 0)
+    HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+    SWITCHER tight
+    {
+	VALUE(versionlabel.sval) HSTRETCH
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+	    LABEL "GridMarkets v5.6.0" HSTRETCH;
+
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[11]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[12]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[12]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[13]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[12]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[13]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[14]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GridMarkets v5.6.0":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[12]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[13]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[14]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[15]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+    }
+}
+dev_label.gad = NULL { }
+submit_start.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+submit_start.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("submit_start", "Submit Render")
+	push VALUE(submit_start.val);
+
+    {  }
+}
+open_manager_console.gad = NULL { }
+}	// Template join.bot
+
+load_preflight_cache.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+load_preflight_cache.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("load_preflight_cache", "Load Cached Preflight Data") toggle VALUE(load_preflight_cache.val);
+
+    {  }
+
+    {  }
+}
+spacer6.gad = NULL { }
+}	// Template join.bot
+
+camNode.gad = NULL { }
+camDataFiles.gad = NULL { }
+
+frame_range_source.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) HSTRETCH
+    { WIDTH(0.18) }
+
+    frame_range_source.label = PARM_LABEL_SIMPLE("Frame Range Source", "frame_range_source") WIDTH(1.5);
+    { WIDTH(0.09) }
+
+    frame_range_source.menu;
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+f.gad = ROW
+{
+   HSTRETCH
+   { WIDTH(0.18) }
+
+   f.label = PARM_LABEL("Start/End/Inc", "f") WIDTH(1.5);
+   PARM(float, 3, "f", none, none, "#1,#2,#3")
+	RANGE(-1,1)  LABELREF(f.label)
+	HSTRETCH;
+
+    { WIDTH(0.1) }
+}
+
+custom_frame_ranges.parm =
+{
+    LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+
+    PARM_LABEL_SIMPLE("Frame Range Count", "custom_frame_ranges") WIDTH(1.5);
+    { WIDTH(0.1) }
+
+    ROW
+    {
+	HSTRETCH(0.5) JUSTIFY(left, center) VALUE(custom_frame_ranges.val)
+
+        custom_frame_ranges.field = PARM_FIELD (integer, "custom_frame_ranges")
+				VALUE(custom_frame_ranges.val) HSTRETCH(0.5)
+				 PREF_WIDTH(0.5);
+
+        ROW
+        {
+	     LOOK(lightline) VMARGIN(1p)
+
+   	     INCREMENT_ICONBUTTON VALUE(custom_frame_ranges.more.val)	
+	    	HELP("Add Another Instance") SIZE(0.2, 0.24);
+	     DECREMENT_ICONBUTTON VALUE(custom_frame_ranges.less.val)	
+	        HELP("Remove Last Instance") SIZE(0.2, 0.24);
+
+	}
+
+	ACTION_BUTTON "Clear" VALUE(custom_frame_ranges.clear.val);
+    }
+
+    { HSTRETCH }
+}
+
+custom_frame_ranges.multilist = 
+{
+    LAYOUT(vertical) HSTRETCH MARGIN(0.05)
+}
+
+custom_frame_ranges.gad =
+{
+    LAYOUT(vertical) HSTRETCH
+    HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+    SWITCHER tight
+    {
+	LAYOUT(overlap!)
+        VALUE(custom_frame_ranges.multilist_hide_buttons.val)
+	{
+	    LAYOUT(vertical) HSTRETCH
+	    custom_frame_ranges.parm;
+	    {LOOK(none) HEIGHT(0.02)}
+	}
+	{
+	}
+    }
+    custom_frame_ranges.multilist;
+}
+
+frame_range_overlap_label.sval := 1;
+
+frame_range_overlap_label.gad = 
+{
+    LAYOUT(vertical) SPACING(1p) HSTRETCH VMARGIN(0.05, 0)
+    HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+    SWITCHER tight
+    {
+	VALUE(frame_range_overlap_label.sval) HSTRETCH
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+	    LABEL " " HSTRETCH;
+
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[5]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[6]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[7]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[8]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[9]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[10]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[11]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[12]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[12]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[13]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[12]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[13]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[14]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL " ":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(frame_range_overlap_label.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[12]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[13]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[14]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(frame_range_overlap_label.val[15]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+    }
+}
+framespec.gad = NULL { }
+take.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+take.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) 
+    {  }
+
+    take.label = PARM_LABEL_SIMPLE("Default Take", "take") WIDTH(1.5);
+    { WIDTH(0.09) }
+
+    take.menu;
+
+    {  }
+
+    {  }
+}
+
+generatelowresmantratake.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    PARM_BUTTON("generatelowresmantratake", "Generate Low Res Mantra Take")
+	push VALUE(generatelowresmantratake.val);
+
+    {  }
+}
+}	// Template join.bot
+
+
+projectname.gad = ROW
+{
+    HSTRETCH JUSTIFY(left, center)
+
+    { WIDTH(0.18) }
+
+    projectname.label = PARM_LABEL("Project Name", "projectname") WIDTH(1.5);
+    PARM_FIELD(string, "projectname") VALUE(projectname.val) 
+	LABELREF(projectname.label)
+	 HSTRETCH;
+
+    { WIDTH(0.1) }
+}
+
+submissionlabel.gad = ROW
+{
+    HSTRETCH JUSTIFY(left, center)
+
+    { WIDTH(0.18) }
+
+    submissionlabel.label = PARM_LABEL("Submission Label", "submissionlabel") WIDTH(1.5);
+    PARM_FIELD(string, "submissionlabel") VALUE(submissionlabel.val) 
+	LABELREF(submissionlabel.label)
+	 HSTRETCH;
+
+    { WIDTH(0.1) }
+}
+
+submission_comment.gad = ROW
+{
+    HSTRETCH JUSTIFY(left, center)
+
+    { WIDTH(0.18) }
+
+    submission_comment.label = PARM_LABEL("Submission Comment", "submission_comment") WIDTH(1.5);
+    PARM_FIELD(string, "submission_comment") VALUE(submission_comment.val) 
+	LABELREF(submission_comment.label)
+	 HSTRETCH;
+
+    { WIDTH(0.1) }
+}
+
+artist.gad = ROW
+{
+    HSTRETCH JUSTIFY(left, center)
+
+    { WIDTH(0.18) }
+
+    artist.label = PARM_LABEL("Artist", "artist") WIDTH(1.5);
+    PARM_FIELD(string, "artist") VALUE(artist.val) 
+	LABELREF(artist.label)
+	 HSTRETCH;
+
+    { WIDTH(0.1) }
+}
+
+environment_variables.parm =
+{
+    LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+
+    PARM_LABEL_SIMPLE("Environment Variables", "environment_variables") WIDTH(1.5);
+    { WIDTH(0.1) }
+
+    ROW
+    {
+	HSTRETCH(0.5) JUSTIFY(left, center) VALUE(environment_variables.val)
+
+        environment_variables.field = PARM_FIELD (integer, "environment_variables")
+				VALUE(environment_variables.val) HSTRETCH(0.5)
+				 PREF_WIDTH(0.5);
+
+        ROW
+        {
+	     LOOK(lightline) VMARGIN(1p)
+
+   	     INCREMENT_ICONBUTTON VALUE(environment_variables.more.val)	
+	    	HELP("Add Another Instance") SIZE(0.2, 0.24);
+	     DECREMENT_ICONBUTTON VALUE(environment_variables.less.val)	
+	        HELP("Remove Last Instance") SIZE(0.2, 0.24);
+
+	}
+
+	ACTION_BUTTON "Clear" VALUE(environment_variables.clear.val);
+    }
+
+    { HSTRETCH }
+}
+
+environment_variables.multilist = 
+{
+    LAYOUT(vertical) HSTRETCH MARGIN(0.05)
+}
+
+environment_variables.gad =
+{
+    LAYOUT(vertical) HSTRETCH
+    HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+    SWITCHER tight
+    {
+	LAYOUT(overlap!)
+        VALUE(environment_variables.multilist_hide_buttons.val)
+	{
+	    LAYOUT(vertical) HSTRETCH
+	    environment_variables.parm;
+	    {LOOK(none) HEIGHT(0.02)}
+	}
+	{
+	}
+    }
+    environment_variables.multilist;
+}
+
+create_directories.parm =
+{
+    LAYOUT(horizontal) SPACING(0.02) HSTRETCH
+
+    PARM_LABEL_SIMPLE("Create Directories", "create_directories") WIDTH(1.5);
+    { WIDTH(0.1) }
+
+    create_directories.field = PARM_FIELD (integer, "create_directories") 
+			VALUE(create_directories.val) HSTRETCH;
+
+    ACTION_BUTTON "More" SENDS(1) VALUE(create_directories.more.val);
+    ACTION_BUTTON "Less" SENDS(1) VALUE(create_directories.less.val);
+    ACTION_BUTTON "Clear" SENDS(1) VALUE(create_directories.clear.val);
+}
+
+create_directories.multilist = 
+{
+    LAYOUT(vertical) HSTRETCH
+}
+
+create_directories.gad =
+{
+    LAYOUT(vertical) HSTRETCH SPACING(0.02)
+
+    create_directories.multilist;
+}
+submit_last_start.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+submit_last_start.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("submit_last_start", "Resubmit Last Render")
+	push VALUE(submit_last_start.val);
+
+    {  }
+}
+spacer1.gad = NULL { }
+}	// Template join.bot
+
+quicklaunch_show_launcher.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+quicklaunch_show_launcher.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("quicklaunch_show_launcher", "Show Launcher When Resubmitting Last Render") toggle VALUE(quicklaunch_show_launcher.val);
+
+    {  }
+
+    {  }
+}
+spacer7.gad = NULL { }
+}	// Template join.bot
+
+quicklaunch_upload_files.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+quicklaunch_upload_files.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("quicklaunch_upload_files", "Upload Files When Resubmitting Last Render") toggle VALUE(quicklaunch_upload_files.val);
+
+    {  }
+
+    {  }
+}
+spacer11.gad = NULL { }
+}	// Template join.bot
+
+quicklaunch_create_jobs.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+quicklaunch_create_jobs.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("quicklaunch_create_jobs", "Create Jobs When Resubmitting Last Render") toggle VALUE(quicklaunch_create_jobs.val);
+
+    {  }
+
+    {  }
+}
+spacer12.gad = NULL { }
+}	// Template join.bot
+
+intersect_strict_framespec.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+intersect_strict_framespec.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("intersect_strict_framespec", "Intersect Strict Frame Ranges with Frame Specification") toggle VALUE(intersect_strict_framespec.val);
+
+    {  }
+
+    {  }
+}
+spacer9.gad = NULL { }
+}	// Template join.bot
+
+upload_all_frames.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+upload_all_frames.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("upload_all_frames", "Upload All Frames For Selected Patterns") toggle VALUE(upload_all_frames.val);
+
+    {  }
+
+    {  }
+}
+spacer10.gad = NULL { }
+}	// Template join.bot
+
+
+sepparm5.gad = 
+
+{
+    LAYOUT(vertical) HSTRETCH HMARGIN(0.18, 0.1)
+    NO_MARGIN_SPACING_SCALE
+
+    { HEIGHT(0.1) }
+    SEPARATOR;
+    { HEIGHT(0.1) }
+}
+redirect_parms.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+redirect_parms.gad = NULL { }
+spacer14.gad = NULL { }
+}	// Template join.bot
+
+detect_dops_paths.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+detect_dops_paths.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("detect_dops_paths", "Find DOPs File Paths") toggle VALUE(detect_dops_paths.val);
+
+    {  }
+
+    {  }
+}
+spacer3.gad = NULL { }
+}	// Template join.bot
+
+
+sepparm2.gad = 
+
+{
+    LAYOUT(vertical) HSTRETCH HMARGIN(0.18, 0.1)
+    NO_MARGIN_SPACING_SCALE
+
+    { HEIGHT(0.1) }
+    SEPARATOR;
+    { HEIGHT(0.1) }
+}
+renderer_disk_mode_export.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+renderer_disk_mode_export.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("renderer_disk_mode_export", "Generate Renderer Disk Files In A Separate Job") toggle VALUE(renderer_disk_mode_export.val);
+
+    {  }
+
+    {  }
+}
+spacer15.gad = NULL { }
+}	// Template join.bot
+
+renderer_disk_mode_export_in_batch.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+renderer_disk_mode_export_in_batch.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("renderer_disk_mode_export_in_batch", "Generate Renderer Disk Files On A Single Machine") toggle VALUE(renderer_disk_mode_export_in_batch.val);
+
+    {  }
+
+    {  }
+}
+spacer16.gad = NULL { }
+}	// Template join.bot
+
+update_to_latest_hda.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+update_to_latest_hda.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("update_to_latest_hda", "Automatically Update Render Submit To Latest Installed Version") toggle VALUE(update_to_latest_hda.val);
+
+    {  }
+
+    {  }
+}
+spacer2.gad = NULL { }
+}	// Template join.bot
+
+
+sepparm6.gad = 
+
+{
+    LAYOUT(vertical) HSTRETCH HMARGIN(0.18, 0.1)
+    NO_MARGIN_SPACING_SCALE
+
+    { HEIGHT(0.1) }
+    SEPARATOR;
+    { HEIGHT(0.1) }
+}
+cache_preflight.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+cache_preflight.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("cache_preflight", "Cache Preflight Data") toggle VALUE(cache_preflight.val);
+
+    {  }
+
+    {  }
+}
+spacer5.gad = NULL { }
+}	// Template join.bot
+
+load_cached_variables.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+load_cached_variables.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("load_cached_variables", "Load Cached Variables with Cached Preflight") toggle VALUE(load_cached_variables.val);
+
+    {  }
+
+    {  }
+}
+spacer4.gad = NULL { }
+}	// Template join.bot
+
+clearcache.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+clearcache.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("clearcache", "Clear Cache")
+	push VALUE(clearcache.val);
+
+    {  }
+}
+spacer13.gad = NULL { }
+}	// Template join.bot
+
+
+preflightcache.gad = ROW
+{
+    HSTRETCH JUSTIFY(left, center)
+
+    { WIDTH(0.18) }
+
+    preflightcache.label = PARM_LABEL("Preflight Cache", "preflightcache") WIDTH(1.5);
+    PARM_FIELD(string, "preflightcache") VALUE(preflightcache.val) 
+	LABELREF(preflightcache.label)
+	 HSTRETCH;
+
+    { WIDTH(0.1) }
+}
+
+sepparm3.gad = 
+
+{
+    LAYOUT(vertical) HSTRETCH HMARGIN(0.18, 0.1)
+    NO_MARGIN_SPACING_SCALE
+
+    { HEIGHT(0.1) }
+    SEPARATOR;
+    { HEIGHT(0.1) }
+}
+clearmanifest.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+clearmanifest.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("clearmanifest", "Clear Manifest")
+	push VALUE(clearmanifest.val);
+
+    {  }
+}
+spacer8.gad = NULL { }
+}	// Template join.bot
+
+
+manifestcache.gad = ROW
+{
+    HSTRETCH JUSTIFY(left, center)
+
+    { WIDTH(0.18) }
+
+    manifestcache.label = PARM_LABEL("Manifest Cache", "manifestcache") WIDTH(1.5);
+    PARM_FIELD(string, "manifestcache") VALUE(manifestcache.val) 
+	LABELREF(manifestcache.label)
+	 HSTRETCH;
+
+    { WIDTH(0.1) }
+}
+
+sepparm4.gad = 
+
+{
+    LAYOUT(vertical) HSTRETCH HMARGIN(0.18, 0.1)
+    NO_MARGIN_SPACING_SCALE
+
+    { HEIGHT(0.1) }
+    SEPARATOR;
+    { HEIGHT(0.1) }
+}
+
+logging_level.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) HSTRETCH
+    { WIDTH(0.18) }
+
+    logging_level.label = PARM_LABEL_SIMPLE("Logging Level", "logging_level") WIDTH(1.5);
+    { WIDTH(0.09) }
+
+    logging_level.menu;
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+print_submission_request_json.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("print_submission_request_json", "Print Submission Request JSON") toggle VALUE(print_submission_request_json.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+manifest.parm =
+{
+    LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+
+    PARM_LABEL_SIMPLE("Manifest", "manifest") WIDTH(1.5);
+    { WIDTH(0.1) }
+
+    ROW
+    {
+	HSTRETCH(0.5) JUSTIFY(left, center) VALUE(manifest.val)
+
+        manifest.field = PARM_FIELD (integer, "manifest")
+				VALUE(manifest.val) HSTRETCH(0.5)
+				 PREF_WIDTH(0.5);
+
+        ROW
+        {
+	     LOOK(lightline) VMARGIN(1p)
+
+   	     INCREMENT_ICONBUTTON VALUE(manifest.more.val)	
+	    	HELP("Add Another Instance") SIZE(0.2, 0.24);
+	     DECREMENT_ICONBUTTON VALUE(manifest.less.val)	
+	        HELP("Remove Last Instance") SIZE(0.2, 0.24);
+
+	}
+
+	ACTION_BUTTON "Clear" VALUE(manifest.clear.val);
+    }
+
+    { HSTRETCH }
+}
+
+manifest.multilist = 
+{
+    LAYOUT(vertical) HSTRETCH MARGIN(0.05)
+}
+
+manifest.gad =
+{
+    LAYOUT(vertical) HSTRETCH
+    HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+    SWITCHER tight
+    {
+	LAYOUT(overlap!)
+        VALUE(manifest.multilist_hide_buttons.val)
+	{
+	    LAYOUT(vertical) HSTRETCH
+	    manifest.parm;
+	    {LOOK(none) HEIGHT(0.02)}
+	}
+	{
+	}
+    }
+    manifest.multilist;
+}
+
+variable_backup.parm =
+{
+    LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+
+    PARM_LABEL_SIMPLE("Variable Backup", "variable_backup") WIDTH(1.5);
+    { WIDTH(0.1) }
+
+    ROW
+    {
+	HSTRETCH(0.5) JUSTIFY(left, center) VALUE(variable_backup.val)
+
+        variable_backup.field = PARM_FIELD (integer, "variable_backup")
+				VALUE(variable_backup.val) HSTRETCH(0.5)
+				 PREF_WIDTH(0.5);
+
+        ROW
+        {
+	     LOOK(lightline) VMARGIN(1p)
+
+   	     INCREMENT_ICONBUTTON VALUE(variable_backup.more.val)	
+	    	HELP("Add Another Instance") SIZE(0.2, 0.24);
+	     DECREMENT_ICONBUTTON VALUE(variable_backup.less.val)	
+	        HELP("Remove Last Instance") SIZE(0.2, 0.24);
+
+	}
+
+	ACTION_BUTTON "Clear" VALUE(variable_backup.clear.val);
+    }
+
+    { HSTRETCH }
+}
+
+variable_backup.multilist = 
+{
+    LAYOUT(vertical) HSTRETCH MARGIN(0.05)
+}
+
+variable_backup.gad =
+{
+    LAYOUT(vertical) HSTRETCH
+    HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+    SWITCHER tight
+    {
+	LAYOUT(overlap!)
+        VALUE(variable_backup.multilist_hide_buttons.val)
+	{
+	    LAYOUT(vertical) HSTRETCH
+	    variable_backup.parm;
+	    {LOOK(none) HEIGHT(0.02)}
+	}
+	{
+	}
+    }
+    variable_backup.multilist;
+}
+framedependent.gad = NULL { }
+submitsuspended.gad = NULL { }
+chunksize.gad = NULL { }
+onjobcomplete.gad = NULL { }
+
+notifyemail.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("notifyemail", "Send Status Emails") toggle VALUE(notifyemail.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+sepparm.gad = 
+
+{
+    LAYOUT(vertical) HSTRETCH HMARGIN(0.18, 0.1)
+    NO_MARGIN_SPACING_SCALE
+
+    { HEIGHT(0.1) }
+    SEPARATOR;
+    { HEIGHT(0.1) }
+}
+
+notifyemailaddresses.gad = ROW
+{
+    HSTRETCH JUSTIFY(left, center)
+
+    { WIDTH(0.18) }
+
+    notifyemailaddresses.label = PARM_LABEL("Email Addresses", "notifyemailaddresses") WIDTH(1.5);
+    PARM_FIELD(string, "notifyemailaddresses") VALUE(notifyemailaddresses.val) 
+	LABELREF(notifyemailaddresses.label)
+	 HSTRETCH;
+
+    { WIDTH(0.1) }
+}
+
+notifyemailstart.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("notifyemailstart", "On Start") toggle VALUE(notifyemailstart.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+notifyemailsuccess.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("notifyemailsuccess", "On Success") toggle VALUE(notifyemailsuccess.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+notifyemailfailure.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("notifyemailfailure", "On Failure") toggle VALUE(notifyemailfailure.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+notifyemailpause.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("notifyemailpause", "On Pause") toggle VALUE(notifyemailpause.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+notifyemailresume.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("notifyemailresume", "On Resume") toggle VALUE(notifyemailresume.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+notifyemailreschedule.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("notifyemailreschedule", "On Reschedule") toggle VALUE(notifyemailreschedule.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+notifyemailprioritychange.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("notifyemailprioritychange", "On Priority Change") toggle VALUE(notifyemailprioritychange.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+parmoverrides.parm =
+{
+    LAYOUT(horizontal) SPACING(0.02) HSTRETCH
+
+    PARM_LABEL_SIMPLE("Parameter Overrides", "parmoverrides") WIDTH(1.5);
+    { WIDTH(0.1) }
+
+    parmoverrides.field = PARM_FIELD (integer, "parmoverrides") 
+			VALUE(parmoverrides.val) HSTRETCH;
+
+    ACTION_BUTTON "More" SENDS(1) VALUE(parmoverrides.more.val);
+    ACTION_BUTTON "Less" SENDS(1) VALUE(parmoverrides.less.val);
+    ACTION_BUTTON "Clear" SENDS(1) VALUE(parmoverrides.clear.val);
+}
+
+parmoverrides.multilist = 
+{
+    LAYOUT(vertical) HSTRETCH
+}
+
+parmoverrides.gad =
+{
+    LAYOUT(vertical) HSTRETCH SPACING(0.02)
+
+    parmoverrides.multilist;
+}
+execute.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+execute.gad = NULL { }
+renderdialog.gad = NULL { }
+}	// Template join.bot
+
+
+devui.gad = 
+{
+
+ LAYOUT(horizontal) HSTRETCH
+ { WIDTH(0.18) }
+
+ devui.label = PARM_LABEL("Show Developer UI", "devui") WIDTH(1.5);
+ PARM(integer, 1, "devui", none, none) RANGE(0,1)
+	 LABELREF(devui.label) HSTRETCH;
+
+  { WIDTH(0.1) }
+}
+
+showmanifest.gad = 
+{
+
+ LAYOUT(horizontal) HSTRETCH
+ { WIDTH(0.18) }
+
+ showmanifest.label = PARM_LABEL("Show Manifest", "showmanifest") WIDTH(1.5);
+ PARM(integer, 1, "showmanifest", none, none) RANGE(0,1)
+	 LABELREF(showmanifest.label) HSTRETCH;
+
+  { WIDTH(0.1) }
+}
+
+showresubmit.gad = 
+{
+
+ LAYOUT(horizontal) HSTRETCH
+ { WIDTH(0.18) }
+
+ showresubmit.label = PARM_LABEL("Show Resubmit", "showresubmit") WIDTH(1.5);
+ PARM(integer, 1, "showresubmit", none, none) RANGE(0,10)
+	 LABELREF(showresubmit.label) HSTRETCH;
+
+  { WIDTH(0.1) }
+}
+
+showadvanced.gad = 
+{
+
+ LAYOUT(horizontal) HSTRETCH
+ { WIDTH(0.18) }
+
+ showadvanced.label = PARM_LABEL("Show Advanced", "showadvanced") WIDTH(1.5);
+ PARM(integer, 1, "showadvanced", none, none) RANGE(0,10)
+	 LABELREF(showadvanced.label) HSTRETCH;
+
+  { WIDTH(0.1) }
+}
+
+folder0_1_1_7_1.gad = 
+{
+    LAYOUT(vertical) HSTRETCH
+
+    TABDIALOG2 flat "folder0_1_1_7_1.gad"
+    { 
+	VALUE(folder0_1_1_7_1.gad.val) STRETCH(1,0)
+
+	TAB "Farm Options"
+	{
+	    LAYOUT(vertical) STRETCH
+
+            HMARGIN(0) VMARGIN(2p) SPACING(0, 2p)
+	    framedependent.gad;		
+	    submitsuspended.gad;		
+	    chunksize.gad;		
+	    onjobcomplete.gad;		
+
+	    { STRETCH(1,1) }
+	}
+
+	TAB "Notification Options"
+	{
+	    LAYOUT(vertical) STRETCH
+
+            HMARGIN(0) VMARGIN(2p) SPACING(0, 2p)
+	    notifyemail.gad;		
+	    sepparm.gad;		
+	    notifyemailaddresses.gad;		
+	    notifyemailstart.gad;		
+	    notifyemailsuccess.gad;		
+	    notifyemailfailure.gad;		
+	    notifyemailpause.gad;		
+	    notifyemailresume.gad;		
+	    notifyemailreschedule.gad;		
+	    notifyemailprioritychange.gad;		
+
+	    { STRETCH(1,1) }
+	}
+    } 
+}
+
+folder0_1_1_4.gad = 
+{
+    LAYOUT(vertical) HSTRETCH
+
+    TABDIALOG2 flat "folder0_1_1_4.gad"
+    { 
+	VALUE(folder0_1_1_4.gad.val) STRETCH(1,0)
+
+	TAB "Manifest"
+	{
+	    LAYOUT(vertical) STRETCH
+
+            HMARGIN(0) VMARGIN(2p) SPACING(0, 2p)
+	    manifest.gad;		
+
+	    { STRETCH(1,1) }
+	}
+
+	TAB "Variable Backup"
+	{
+	    LAYOUT(vertical) STRETCH
+
+            HMARGIN(0) VMARGIN(2p) SPACING(0, 2p)
+	    variable_backup.gad;		
+
+	    { STRETCH(1,1) }
+	}
+
+	TAB "Developer"
+	{
+	    LAYOUT(vertical) STRETCH
+
+            HMARGIN(0) VMARGIN(2p) SPACING(0, 2p)
+	    devui.gad;		
+	    showmanifest.gad;		
+	    showresubmit.gad;		
+	    showadvanced.gad;		
+
+	    { STRETCH(1,1) }
+	}
+    } 
+}
+
+folder4.gad = 
+GROUP collapsible "Render Submit Node" flat   
+{
+    VALUE(folder4.gad.val) LAYOUT(vertical) HSTRETCH
+	    update_to_latest_hda.row.join;		
+	    sepparm6.gad;		
+	    cache_preflight.row.join;		
+	    load_cached_variables.row.join;		
+	    clearcache.row.join;		
+	    preflightcache.gad;		
+	    sepparm3.gad;		
+	    clearmanifest.row.join;		
+	    manifestcache.gad;		
+	    sepparm4.gad;		
+	    logging_level.gad;		
+	    print_submission_request_json.gad;		
+} 
+
+folder3.gad = 
+GROUP collapsible "Job Generation" flat   
+{
+    VALUE(folder3.gad.val) LAYOUT(vertical) HSTRETCH
+	    intersect_strict_framespec.row.join;		
+	    upload_all_frames.row.join;		
+	    sepparm5.gad;		
+	    redirect_parms.row.join;		
+	    detect_dops_paths.row.join;		
+	    sepparm2.gad;		
+	    renderer_disk_mode_export.row.join;		
+	    renderer_disk_mode_export_in_batch.row.join;		
+} 
+
+folder0.gad = 
+GROUP collapsible "Resubmit" flat   
+{
+    VALUE(folder0.gad.val) LAYOUT(vertical) HSTRETCH
+	    submit_last_start.row.join;		
+	    quicklaunch_show_launcher.row.join;		
+	    quicklaunch_upload_files.row.join;		
+	    quicklaunch_create_jobs.row.join;		
+} 
+
+submission_settings_folder.gad = 
+
+GROUP simple "Submission Settings" flat 
+{ 
+    VALUE(submission_settings_folder.gad.val) LAYOUT(vertical) HSTRETCH 
+	    projectname.gad;		
+	    submissionlabel.gad;		
+	    submission_comment.gad;		
+	    artist.gad;		
+} 
+
+take_settings_folder.gad = 
+
+GROUP simple "Take Settings" flat 
+{ 
+    VALUE(take_settings_folder.gad.val) LAYOUT(vertical) HSTRETCH 
+	    take.row.join;		
+} 
+
+frame_range_options.gad = 
+
+GROUP simple "Frame Range Settings" flat 
+{ 
+    VALUE(frame_range_options.gad.val) LAYOUT(vertical) HSTRETCH 
+	    frame_range_source.gad;		
+	    f.gad;		
+	    custom_frame_ranges.gad;		
+	    frame_range_overlap_label.gad;		
+	    framespec.gad;		
+} 
+
+folder0_1_1.gad = 
+{
+    LAYOUT(vertical) HSTRETCH
+
+    TABDIALOG2 flat "folder0_1_1.gad"
+    { 
+	VALUE(folder0_1_1.gad.val) STRETCH(1,0)
+
+	TAB "Scene Options"
+	{
+	    LAYOUT(vertical) STRETCH
+
+            HMARGIN(0) VMARGIN(2p) SPACING(0, 2p)
+	    frame_range_options.gad;		
+	    take_settings_folder.gad;		
+	    submission_settings_folder.gad;		
+
+	    { STRETCH(1,1) }
+	}
+
+	TAB "Environment"
+	{
+	    LAYOUT(vertical) STRETCH
+
+            HMARGIN(0) VMARGIN(2p) SPACING(0, 2p)
+	    environment_variables.gad;		
+	    create_directories.gad;		
+
+	    { STRETCH(1,1) }
+	}
+
+	TAB "Advanced"
+	{
+	    LAYOUT(vertical) STRETCH
+
+            HMARGIN(0) VMARGIN(2p) SPACING(0, 2p)
+	    folder0.gad;		
+	    folder3.gad;		
+	    folder4.gad;		
+
+	    { STRETCH(1,1) }
+	}
+    } 
+}
+
+dialog_norm.gad = 
+{
+    LAYOUT(vertical) SPACING(0.02) HSTRETCH 
+    versionlabel.gad; 
+    dev_label.gad; 
+    submit_start.row.join; 
+    load_preflight_cache.row.join; 
+    camNode.gad; 
+    camDataFiles.gad; 
+    folder0_1_1.gad; 
+    folder0_1_1_4.gad; 
+} 
+// dialog.bot.ui
+
+extrastuffstowbar_minimize.val := 1;
+
+dialog = OPENNOTIFIER
+{
+    LAYOUT(vertical) SPACING(0.02) LOOK(bg) VALUE(open.val_) HSTRETCH
+
+    { HEIGHT(1p) LOOK(bg) HSTRETCH }
+
+    dialog_norm.gad;
+}

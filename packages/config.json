@@ -1,0 +1,16 @@
+{
+  "hpath": [
+    {
+      "value": "/home/agorgec/workspace/houdini_config/",
+      "method": "append"
+    }
+  ],
+  "env": [
+    {
+      "PYTHONPATH": {
+        "value": "/home/agorgec/miniconda3/envs/houdini/lib/python3.11/site-packages",
+        "method": "append"
+      }
+    }
+  ]
+}

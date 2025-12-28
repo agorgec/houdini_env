@@ -1,0 +1,1268 @@
+// Magic: 972d1d0c
+// Automatically generated PSI dialog (PSI version 21.0.559)
+// Sun Dec 21 22:06:18 2025
+
+
+f_tmp = FLOAT_FIELD;	// dialog.top.ui
+
+versionlabel.sval := 1;
+
+versionlabel.gad = 
+{
+    LAYOUT(vertical) SPACING(1p) HSTRETCH VMARGIN(0.05, 0)
+    HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+    SWITCHER tight
+    {
+	VALUE(versionlabel.sval) HSTRETCH
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+	    LABEL "GM Cloud Cache v2.12" HSTRETCH;
+
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[11]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[12]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[12]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[13]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[12]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[13]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[14]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+        {
+            LAYOUT(horizontal) HSTRETCH
+
+            LABEL "GM Cloud Cache v2.12":1.5 JUSTIFY(right, center);
+
+            LABEL VALUE(versionlabel.val[0]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[1]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[2]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[3]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[4]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[5]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[6]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[7]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[8]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[9]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[10]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[11]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[12]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[13]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[14]) JUSTIFY(center,center) HSTRETCH;
+            LABEL VALUE(versionlabel.val[15]) JUSTIFY(center,center) HSTRETCH;
+        }
+
+    }
+}
+description.gad = NULL { }
+loadfromdisk.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+loadfromdisk.gad = ROW
+{
+    
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("loadfromdisk", "Load from Disk     ") toggle VALUE(loadfromdisk.val);
+
+    {  }
+
+    {  }
+}
+
+reload.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    PARM_BUTTON("reload", "Reload Geometry")
+	push VALUE(reload.val);
+
+    {  }
+}
+}	// Template join.bot
+
+
+filemode.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) HSTRETCH
+    { WIDTH(0.18) }
+
+    filemode.label = PARM_LABEL_SIMPLE("File Mode", "filemode") WIDTH(1.5);
+    { WIDTH(0.09) }
+
+    filemode.menu;
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+file.gad = 
+{
+ LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+ { WIDTH(0.18) }
+
+ file.label = PARM_LABEL("Geometry File", "file") WIDTH(1.5);
+
+ PARM_FIELD (pathstring, "file") LABELREF(file.label)
+	VALUE(file.val)  HSTRETCH;
+
+    file.menu SIZE(0.26, 0.26) LOOK(menuiconbutton);
+
+ ACTION_ICONBUTTON "BUTTONS_chooser_file" VALUE(file.plus) LOOKFLAT
+    HELP("Open floating file chooser") UI_FLAT_ICON_BTN_SIZE_SMALL;
+
+ { WIDTH(0.1) }
+}
+show_additional_1.gad = NULL { }
+show_additional_2.gad = NULL { }
+show_additional_3.gad = NULL { }
+sepparm3.gad = NULL { }
+
+file_additional_1.gad = 
+{
+ LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+ { WIDTH(0.18) }
+
+ file_additional_1.label = PARM_LABEL("Additional File 1", "file_additional_1") WIDTH(1.5);
+
+ PARM_FIELD (pathstring, "file_additional_1") LABELREF(file_additional_1.label)
+	VALUE(file_additional_1.val)  HSTRETCH;
+
+    file_additional_1.menu SIZE(0.26, 0.26) LOOK(menuiconbutton);
+
+ ACTION_ICONBUTTON "BUTTONS_chooser_file" VALUE(file_additional_1.plus) LOOKFLAT
+    HELP("Open floating file chooser") UI_FLAT_ICON_BTN_SIZE_SMALL;
+
+ { WIDTH(0.1) }
+}
+
+file_additional_2.gad = 
+{
+ LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+ { WIDTH(0.18) }
+
+ file_additional_2.label = PARM_LABEL("Additional File 2", "file_additional_2") WIDTH(1.5);
+
+ PARM_FIELD (pathstring, "file_additional_2") LABELREF(file_additional_2.label)
+	VALUE(file_additional_2.val)  HSTRETCH;
+
+    file_additional_2.menu SIZE(0.26, 0.26) LOOK(menuiconbutton);
+
+ ACTION_ICONBUTTON "BUTTONS_chooser_file" VALUE(file_additional_2.plus) LOOKFLAT
+    HELP("Open floating file chooser") UI_FLAT_ICON_BTN_SIZE_SMALL;
+
+ { WIDTH(0.1) }
+}
+
+file_additional_3.gad = 
+{
+ LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+ { WIDTH(0.18) }
+
+ file_additional_3.label = PARM_LABEL("Additional File 3", "file_additional_3") WIDTH(1.5);
+
+ PARM_FIELD (pathstring, "file_additional_3") LABELREF(file_additional_3.label)
+	VALUE(file_additional_3.val)  HSTRETCH;
+
+    file_additional_3.menu SIZE(0.26, 0.26) LOOK(menuiconbutton);
+
+ ACTION_ICONBUTTON "BUTTONS_chooser_file" VALUE(file_additional_3.plus) LOOKFLAT
+    HELP("Open floating file chooser") UI_FLAT_ICON_BTN_SIZE_SMALL;
+
+ { WIDTH(0.1) }
+}
+
+sepparm2.gad = 
+
+{
+    LAYOUT(vertical) HSTRETCH HMARGIN(0.18, 0.1)
+    NO_MARGIN_SPACING_SCALE
+
+    { HEIGHT(0.1) }
+    SEPARATOR;
+    { HEIGHT(0.1) }
+}
+spawnrop.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+spawnrop.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("spawnrop", " Spawn ROP ")
+	push VALUE(spawnrop.val);
+
+    {  }
+}
+
+spawnroppath.gad = 
+{
+ LAYOUT(horizontal) HSTRETCH JUSTIFY(left,center)
+ {  }
+
+ spawnroppath.label = PARM_LABEL("@", "spawnroppath") ;
+ PARM_FIELD(pathstring, "spawnroppath") VALUE(spawnroppath.val) 
+	LABELREF(spawnroppath.label) HSTRETCH;
+
+ ACTION_ICONBUTTON "BUTTONS_jump" VALUE(spawnroppath.jump)
+    HELP("Jump to operator\nCtrl+LMB: Open parameters popup dialog")
+    UI_FLAT_ICON_BTN_SIZE_SMALL LOOKFLAT;
+
+ ACTION_ICONBUTTON "BUTTONS_chooser_node" VALUE(spawnroppath.plus)
+    HELP("Open floating operator chooser") UI_FLAT_ICON_BTN_SIZE_SMALL 
+    LOOKFLAT;
+
+ {  }
+}
+}	// Template join.bot
+
+spawnread.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+spawnread.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("spawnread", "Spawn Read")
+	push VALUE(spawnread.val);
+
+    {  }
+}
+
+spawnreadpath.gad = 
+{
+ LAYOUT(horizontal) HSTRETCH JUSTIFY(left,center)
+ {  }
+
+ spawnreadpath.label = PARM_LABEL("@", "spawnreadpath") ;
+ PARM_FIELD(pathstring, "spawnreadpath") VALUE(spawnreadpath.val) 
+	LABELREF(spawnreadpath.label) HSTRETCH;
+
+ ACTION_ICONBUTTON "BUTTONS_jump" VALUE(spawnreadpath.jump)
+    HELP("Jump to operator\nCtrl+LMB: Open parameters popup dialog")
+    UI_FLAT_ICON_BTN_SIZE_SMALL LOOKFLAT;
+
+ ACTION_ICONBUTTON "BUTTONS_chooser_node" VALUE(spawnreadpath.plus)
+    HELP("Open floating operator chooser") UI_FLAT_ICON_BTN_SIZE_SMALL 
+    LOOKFLAT;
+
+ {  }
+}
+}	// Template join.bot
+
+
+sepparm.gad = 
+
+{
+    LAYOUT(vertical) HSTRETCH HMARGIN(0.18, 0.1)
+    NO_MARGIN_SPACING_SCALE
+
+    { HEIGHT(0.1) }
+    SEPARATOR;
+    { HEIGHT(0.1) }
+}
+
+rendersim.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("rendersim", "Batch All Frames On A Single Machine (Simulation)") toggle VALUE(rendersim.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+rendergpu.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("rendergpu", "Caching Requires a GPU") toggle VALUE(rendergpu.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+sim_preview.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("sim_preview", "Simulation Preview") toggle VALUE(sim_preview.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+camNode.gad = NULL { }
+extract_camera.gad = NULL { }
+execute.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+
+execute.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.1) }
+
+    PARM_BUTTON("execute", "Render")
+	push VALUE(execute.val);
+
+    {  }
+}
+
+executebackground.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    PARM_BUTTON("executebackground", "Background Render")
+	push VALUE(executebackground.val);
+
+    {  }
+}
+
+renderdialog.gad = ROW
+{
+    JUSTIFY(left, center)
+    {  }
+
+    PARM_BUTTON("renderdialog", "Render Control...")
+	push VALUE(renderdialog.val);
+
+    {  }
+}
+}	// Template join.bot
+
+
+trange.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) HSTRETCH
+    { WIDTH(0.18) }
+
+    trange.label = PARM_LABEL_SIMPLE("Valid Frame Range", "trange") WIDTH(1.5);
+    { WIDTH(0.09) }
+
+    trange.menu;
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+f.gad = ROW
+{
+   HSTRETCH
+   { WIDTH(0.18) }
+
+   f.label = PARM_LABEL("Start/End/Inc", "f") WIDTH(1.5);
+   PARM(float, 3, "f", none, none, "#1,#2,#3")
+	RANGE(0,10)  LABELREF(f.label)
+	HSTRETCH;
+
+    { WIDTH(0.1) }
+}
+
+substeps.gad = 
+{
+
+ LAYOUT(horizontal) HSTRETCH
+ { WIDTH(0.18) }
+
+ substeps.label = PARM_LABEL("Substeps", "substeps") WIDTH(1.5);
+ PARM(integer, 1, "substeps", none, none) RANGE(1,10)
+	LOCK_RANGE_MIN LABELREF(substeps.label) HSTRETCH;
+
+  { WIDTH(0.1) }
+}
+
+take.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) HSTRETCH
+    { WIDTH(0.18) }
+
+    take.label = PARM_LABEL_SIMPLE("Render With Take", "take") WIDTH(1.5);
+    { WIDTH(0.09) }
+
+    take.menu;
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+xformtype.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) HSTRETCH
+    { WIDTH(0.18) }
+
+    xformtype.label = PARM_LABEL_SIMPLE("Transform", "xformtype") WIDTH(1.5);
+    { WIDTH(0.09) }
+
+    xformtype.menu;
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+mkpath.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("mkpath", "Create Intermediate Directories") toggle VALUE(mkpath.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+initsim.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("initsim", "Initialize Simulation OPs") toggle VALUE(initsim.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+alfprogress.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("alfprogress", "Alfred Style Progress") toggle VALUE(alfprogress.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+saveretry.gad = 
+{
+
+ LAYOUT(horizontal) HSTRETCH
+ { WIDTH(0.18) }
+
+ saveretry.label = PARM_LABEL("Save Retries", "saveretry") WIDTH(1.5);
+ PARM(integer, 1, "saveretry", none, none) RANGE(0,5)
+	LOCK_RANGE_MIN LABELREF(saveretry.label) HSTRETCH;
+
+  { WIDTH(0.1) }
+}
+
+savebackground.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("savebackground", "Save in Background") toggle VALUE(savebackground.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+tprerender.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+tprerender.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0, 0) NO_MARGIN_SPACING_SCALE
+
+tprerender.gad = PARM_BUTTON("tprerender", "") toggle VALUE(tprerender.val) RETAIN_SIZE_WHEN_HIDDEN;
+
+prerender.gad = 
+{
+ LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+ {  }
+
+ prerender.label = PARM_LABEL("Pre-Render Script", "prerender") WIDTH(1.32);
+
+ PARM_FIELD (pathstring, "prerender") LABELREF(prerender.label)
+	VALUE(prerender.val)  HSTRETCH;
+
+    prerender.menu SIZE(0.26, 0.26) LOOK(menuiconbutton);
+
+ ACTION_ICONBUTTON "BUTTONS_chooser_file" VALUE(prerender.plus) LOOKFLAT
+    HELP("Open floating file chooser") UI_FLAT_ICON_BTN_SIZE_SMALL;
+
+ {  }
+}
+}	
+
+lprerender.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) 
+    {  }
+
+    lprerender.menu;
+
+    {  }
+
+    {  }
+}
+}	// Template join.bot
+
+tpreframe.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+tpreframe.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0, 0) NO_MARGIN_SPACING_SCALE
+
+tpreframe.gad = PARM_BUTTON("tpreframe", "") toggle VALUE(tpreframe.val) RETAIN_SIZE_WHEN_HIDDEN;
+
+preframe.gad = 
+{
+ LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+ {  }
+
+ preframe.label = PARM_LABEL("Pre-Frame Script", "preframe") WIDTH(1.32);
+
+ PARM_FIELD (pathstring, "preframe") LABELREF(preframe.label)
+	VALUE(preframe.val)  HSTRETCH;
+
+    preframe.menu SIZE(0.26, 0.26) LOOK(menuiconbutton);
+
+ ACTION_ICONBUTTON "BUTTONS_chooser_file" VALUE(preframe.plus) LOOKFLAT
+    HELP("Open floating file chooser") UI_FLAT_ICON_BTN_SIZE_SMALL;
+
+ {  }
+}
+}	
+
+lpreframe.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) 
+    {  }
+
+    lpreframe.menu;
+
+    {  }
+
+    {  }
+}
+}	// Template join.bot
+
+tpostframe.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+tpostframe.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0, 0) NO_MARGIN_SPACING_SCALE
+
+tpostframe.gad = PARM_BUTTON("tpostframe", "") toggle VALUE(tpostframe.val) RETAIN_SIZE_WHEN_HIDDEN;
+
+postframe.gad = 
+{
+ LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+ {  }
+
+ postframe.label = PARM_LABEL("Post-Frame Script", "postframe") WIDTH(1.32);
+
+ PARM_FIELD (pathstring, "postframe") LABELREF(postframe.label)
+	VALUE(postframe.val)  HSTRETCH;
+
+    postframe.menu SIZE(0.26, 0.26) LOOK(menuiconbutton);
+
+ ACTION_ICONBUTTON "BUTTONS_chooser_file" VALUE(postframe.plus) LOOKFLAT
+    HELP("Open floating file chooser") UI_FLAT_ICON_BTN_SIZE_SMALL;
+
+ {  }
+}
+}	
+
+lpostframe.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) 
+    {  }
+
+    lpostframe.menu;
+
+    {  }
+
+    {  }
+}
+}	// Template join.bot
+
+tpostwrite.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+tpostwrite.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0, 0) NO_MARGIN_SPACING_SCALE
+
+tpostwrite.gad = PARM_BUTTON("tpostwrite", "") toggle VALUE(tpostwrite.val) RETAIN_SIZE_WHEN_HIDDEN;
+
+postwrite.gad = 
+{
+ LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+ {  }
+
+ postwrite.label = PARM_LABEL("Post-Write Script", "postwrite") WIDTH(1.32);
+
+ PARM_FIELD (pathstring, "postwrite") LABELREF(postwrite.label)
+	VALUE(postwrite.val)  HSTRETCH;
+
+    postwrite.menu SIZE(0.26, 0.26) LOOK(menuiconbutton);
+
+ ACTION_ICONBUTTON "BUTTONS_chooser_file" VALUE(postwrite.plus) LOOKFLAT
+    HELP("Open floating file chooser") UI_FLAT_ICON_BTN_SIZE_SMALL;
+
+ {  }
+}
+}	
+
+lpostwrite.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) 
+    {  }
+
+    lpostwrite.menu;
+
+    {  }
+
+    {  }
+}
+}	// Template join.bot
+
+tpostrender.row.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+tpostrender.join =		
+{
+
+  LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+  HMARGIN(0, 0) NO_MARGIN_SPACING_SCALE
+
+tpostrender.gad = PARM_BUTTON("tpostrender", "") toggle VALUE(tpostrender.val) RETAIN_SIZE_WHEN_HIDDEN;
+
+postrender.gad = 
+{
+ LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+ {  }
+
+ postrender.label = PARM_LABEL("Post-Render Script", "postrender") WIDTH(1.32);
+
+ PARM_FIELD (pathstring, "postrender") LABELREF(postrender.label)
+	VALUE(postrender.val)  HSTRETCH;
+
+    postrender.menu SIZE(0.26, 0.26) LOOK(menuiconbutton);
+
+ ACTION_ICONBUTTON "BUTTONS_chooser_file" VALUE(postrender.plus) LOOKFLAT
+    HELP("Open floating file chooser") UI_FLAT_ICON_BTN_SIZE_SMALL;
+
+ {  }
+}
+}	
+
+lpostrender.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) 
+    {  }
+
+    lpostrender.menu;
+
+    {  }
+
+    {  }
+}
+}	// Template join.bot
+
+
+deleteattributes.gad = ROW
+{
+    HSTRETCH JUSTIFY(left, center)
+
+    { WIDTH(0.18) }
+
+    deleteattributes.label = PARM_LABEL("Delete Attributes", "deleteattributes") WIDTH(1.5);
+    PARM_FIELD(string, "deleteattributes") VALUE(deleteattributes.val) 
+	LABELREF(deleteattributes.label)
+	 HSTRETCH;
+
+    { WIDTH(0.1) }
+}
+
+deletegroups.gad = ROW
+{
+    HSTRETCH JUSTIFY(left, center)
+
+    { WIDTH(0.18) }
+
+    deletegroups.label = PARM_LABEL("Delete Groups", "deletegroups") WIDTH(1.5);
+    PARM_FIELD(string, "deletegroups") VALUE(deletegroups.val) 
+	LABELREF(deletegroups.label)
+	 HSTRETCH;
+
+    { WIDTH(0.1) }
+}
+
+numcasts.parm =
+{
+    LAYOUT(horizontal) HSTRETCH JUSTIFY(left, center)
+
+    PARM_LABEL_SIMPLE("Number of Casts", "numcasts") WIDTH(1.5);
+    { WIDTH(0.1) }
+
+    ROW
+    {
+	HSTRETCH(0.5) JUSTIFY(left, center) VALUE(numcasts.val)
+
+        numcasts.field = PARM_FIELD (integer, "numcasts")
+				VALUE(numcasts.val) HSTRETCH(0.5)
+				 PREF_WIDTH(0.5);
+
+        ROW
+        {
+	     LOOK(lightline) VMARGIN(1p)
+
+   	     INCREMENT_ICONBUTTON VALUE(numcasts.more.val)	
+	    	HELP("Add Another Instance") SIZE(0.2, 0.24);
+	     DECREMENT_ICONBUTTON VALUE(numcasts.less.val)	
+	        HELP("Remove Last Instance") SIZE(0.2, 0.24);
+
+	}
+
+	ACTION_BUTTON "Clear" VALUE(numcasts.clear.val);
+    }
+
+    { HSTRETCH }
+}
+
+numcasts.multilist = 
+{
+    LAYOUT(vertical) HSTRETCH MARGIN(0.05)
+}
+
+numcasts.gad =
+{
+    LAYOUT(vertical) HSTRETCH
+    HMARGIN(0.18, 0.1) NO_MARGIN_SPACING_SCALE
+    SWITCHER tight
+    {
+	LAYOUT(overlap!)
+        VALUE(numcasts.multilist_hide_buttons.val)
+	{
+	    LAYOUT(vertical) HSTRETCH
+	    numcasts.parm;
+	    {LOOK(none) HEIGHT(0.02)}
+	}
+	{
+	}
+    }
+    numcasts.multilist;
+}
+
+missingframe.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) HSTRETCH
+    { WIDTH(0.18) }
+
+    missingframe.label = PARM_LABEL_SIMPLE("Missing Frame", "missingframe") WIDTH(1.5);
+    { WIDTH(0.09) }
+
+    missingframe.menu;
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+loadtype.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) HSTRETCH
+    { WIDTH(0.18) }
+
+    loadtype.label = PARM_LABEL_SIMPLE("Load", "loadtype") WIDTH(1.5);
+    { WIDTH(0.09) }
+
+    loadtype.menu;
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+packedviewedit.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) HSTRETCH
+    { WIDTH(0.18) }
+
+    packedviewedit.label = PARM_LABEL_SIMPLE("Display Packed As", "packedviewedit") WIDTH(1.5);
+    { WIDTH(0.09) }
+
+    packedviewedit.menu;
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+viewportlod.gad = 
+{
+    LAYOUT(horizontal) JUSTIFY(left, center) HSTRETCH
+    { WIDTH(0.18) }
+
+    viewportlod.label = PARM_LABEL_SIMPLE("Display As", "viewportlod") WIDTH(1.5);
+    { WIDTH(0.09) }
+
+    viewportlod.menu;
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+packexpanded.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("packexpanded", "Pack Using Expanded/Absolute File Path") toggle VALUE(packexpanded.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+delayload.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("delayload", "Delay Load Geometry") toggle VALUE(delayload.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+cachesize.gad = 
+{
+
+ LAYOUT(horizontal) HSTRETCH
+ { WIDTH(0.18) }
+
+ cachesize.label = PARM_LABEL("Cache Frames", "cachesize") WIDTH(1.5);
+ PARM(integer, 1, "cachesize", none, none) RANGE(0,10)
+	 LABELREF(cachesize.label) HSTRETCH;
+
+  { WIDTH(0.1) }
+}
+
+prefetch.gad = ROW
+{
+    HSTRETCH
+    { WIDTH(0.18) }
+
+    { WIDTH(1.5) }
+    { WIDTH(0.08) }
+
+    PARM_BUTTON("prefetch", "Pre-fetch Geometry") toggle VALUE(prefetch.val);
+
+    { HSTRETCH }
+
+    { WIDTH(0.1) }
+}
+
+folder1.gad = 
+{
+    LAYOUT(vertical) HSTRETCH
+
+    TABDIALOG2 flat "folder1.gad"
+    { 
+	VALUE(folder1.gad.val) STRETCH(1,0)
+
+	TAB "Save to File"
+	{
+	    LAYOUT(vertical) STRETCH
+
+            HMARGIN(0) VMARGIN(2p) SPACING(0, 2p)
+	    execute.row.join;		
+	    trange.gad;		
+	    f.gad;		
+	    substeps.gad;		
+	    take.gad;		
+	    xformtype.gad;		
+	    mkpath.gad;		
+	    initsim.gad;		
+	    alfprogress.gad;		
+	    saveretry.gad;		
+	    savebackground.gad;		
+	    tprerender.row.join;		
+	    tpreframe.row.join;		
+	    tpostframe.row.join;		
+	    tpostwrite.row.join;		
+	    tpostrender.row.join;		
+
+	    { STRETCH(1,1) }
+	}
+
+	TAB "Save Filter"
+	{
+	    LAYOUT(vertical) STRETCH
+
+            HMARGIN(0) VMARGIN(2p) SPACING(0, 2p)
+	    deleteattributes.gad;		
+	    deletegroups.gad;		
+	    numcasts.gad;		
+
+	    { STRETCH(1,1) }
+	}
+
+	TAB "Load from File"
+	{
+	    LAYOUT(vertical) STRETCH
+
+            HMARGIN(0) VMARGIN(2p) SPACING(0, 2p)
+	    missingframe.gad;		
+	    loadtype.gad;		
+	    packedviewedit.gad;		
+	    viewportlod.gad;		
+	    packexpanded.gad;		
+	    delayload.gad;		
+	    cachesize.gad;		
+	    prefetch.gad;		
+
+	    { STRETCH(1,1) }
+	}
+    } 
+}
+
+dialog_norm.gad = 
+{
+    LAYOUT(vertical) SPACING(0.02) HSTRETCH 
+    versionlabel.gad; 
+    description.gad; 
+    loadfromdisk.row.join; 
+    filemode.gad; 
+    file.gad; 
+    show_additional_1.gad; 
+    show_additional_2.gad; 
+    show_additional_3.gad; 
+    sepparm3.gad; 
+    file_additional_1.gad; 
+    file_additional_2.gad; 
+    file_additional_3.gad; 
+    sepparm2.gad; 
+    spawnrop.row.join; 
+    spawnread.row.join; 
+    sepparm.gad; 
+    rendersim.gad; 
+    rendergpu.gad; 
+    sim_preview.gad; 
+    camNode.gad; 
+    extract_camera.gad; 
+    folder1.gad; 
+} 
+// dialog.bot.ui
+
+extrastuffstowbar_minimize.val := 1;
+
+dialog = OPENNOTIFIER
+{
+    LAYOUT(vertical) SPACING(0.02) LOOK(bg) VALUE(open.val_) HSTRETCH
+
+    { HEIGHT(1p) LOOK(bg) HSTRETCH }
+
+    dialog_norm.gad;
+}
